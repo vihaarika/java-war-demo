@@ -3,7 +3,7 @@
 Simple demo of a  **Java web application (frontend + backend)** packaged as a  **WAR**, deployed on  **Apache Tomcat** running inside a container (**Docker** or **Podman**), with GitHub Actions for CI/CD and image publishing to  **Docker Hub** or  **GitHub Container Registry (GHCR)**.
 
 This demo covers a typical flow:
-1. Compile Java project
+1. Compile Java project.
 2. Generate WAR file
 3. Build container image using Tomcat
 4. Push image to Docker Hub or GitHub Container Registry (GHCR)
@@ -258,3 +258,4 @@ Educational demo – free to use for learning and testing.
 ---
 
 💡 **DevOps Tip**: this project is ideal for explaining the difference between build-time (WAR generation) and runtime (Tomcat container).
+CI/CD pipeline setup using GitHub Actions and Docker.
